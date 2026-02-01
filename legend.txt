@@ -1,0 +1,24 @@
+CROWN → DBDC SYSTEM LEGEND
+
+Halo Ring:
+16 total channels
+- 8 monitoring (dual-band EEG)
+- 8 therapy (stimulation + verification)
+
+Dual Light Streams:
+High-band path (0.5–100 Hz, AC, 1,000x)
+Low-band path (0.01–50 Hz, DC, 10,000x)
+
+Crossed Threads:
+Overlap region (0.5–50 Hz)
+Cross-correlation + gain ratio
+Real-time drift correction
+
+Pulse Core:
+Calibration + coherence engine
+
+Crown Points:
+Therapy outputs (tDCS / tACS / adaptive neuromodulation)
+
+Aura Field:
+Artifact detection + coherence envelope
