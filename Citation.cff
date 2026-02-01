@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Dual-Band Differential Calibration EEG"
+authors:
+  - family-names: Grizzley
+    given-names: J.
+version: 1.0.0
+date-released: 2026-02-01
+license: MIT
+repository-code: https://github.com/yourname/dual-band-differential-calibration-eeg
